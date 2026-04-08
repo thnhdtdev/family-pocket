@@ -28,8 +28,8 @@ export default function App() {
         </View>
 
         {/* Right */}
-        <TouchableOpacity className="h-10 w-10 rounded-full bg-card items-center justify-center border border-border/50">
-          <Bell size={20} color="#000" />
+        <TouchableOpacity className="h-10 w-10 rounded-full bg-gray-100 dark:bg-gray-800 items-center justify-center border border-gray-200 dark:border-gray-700">
+          <Bell size={20} className="text-foreground" color={undefined} />
         </TouchableOpacity>
 
       </View>
